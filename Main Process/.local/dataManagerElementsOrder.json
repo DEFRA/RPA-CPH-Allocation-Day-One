@@ -19,18 +19,6 @@
       "Path": "Main.xaml",
       "SortBy": 0,
       "VariablesSectionElementsOrder": [
-        "g_arrCaseID&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_Config&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_swProcessingTimer&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_intExitPoint&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_BearerToken&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_TransactionItem&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_arrCaseID&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
-        "g_Config&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
-        "g_swProcessingTimer&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
-        "g_intExitPoint&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
-        "g_BearerToken&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
-        "g_TransactionItem&cba0b760-3bf2-443d-b2bc-1a944da0b6e6",
         "SystemException&StateMachine_1",
         "BusinessException&StateMachine_1",
         "TransactionNumber&StateMachine_1",
@@ -51,7 +39,13 @@
         "boolFolderExists&Sequence_42",
         "boolShouldStop&Sequence_25",
         "dateCaseStartTime&State_3",
-        "strCaseIDText&Sequence_28"
+        "strCaseIDText&Sequence_28",
+        "g_arrCaseID&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_Config&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_swProcessingTimer&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_intExitPoint&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_BearerToken&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_TransactionItem&ba4b2bc0-df49-4a29-a549-aabaa122cd99"
       ],
       "ArgumentsSectionElementsOrder": [
         "in_boolUnattended"
@@ -236,12 +230,12 @@
       "Path": "Process/Process Transaction.xaml",
       "SortBy": 0,
       "VariablesSectionElementsOrder": [
-        "g_arrCaseID&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_Config&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_swProcessingTimer&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_intExitPoint&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_BearerToken&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
-        "g_TransactionItem&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0",
+        "g_arrCaseID&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_Config&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_swProcessingTimer&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_intExitPoint&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_BearerToken&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_TransactionItem&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
         "strSBI&Flowchart_1",
         "dictSearchFields&Flowchart_1",
         "strCRNFirst&Flowchart_1",
@@ -492,6 +486,41 @@
         "g_TransactionItem&1240b22e-2d62-40e0-b6f0-19a1ebacc5b0"
       ],
       "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Process/Process Subflows/Add Internal Note.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_Config&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_swProcessingTimer&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_intExitPoint&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_BearerToken&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_TransactionItem&ba4b2bc0-df49-4a29-a549-aabaa122cd99"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_strSubject",
+        "in_strDescription"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Process/Process Subflows/Update Case Title.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_Config&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_swProcessingTimer&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_intExitPoint&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_BearerToken&ba4b2bc0-df49-4a29-a549-aabaa122cd99",
+        "g_TransactionItem&ba4b2bc0-df49-4a29-a549-aabaa122cd99"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_strCaseTitle"
+      ],
       "ConstantsSectionElementsOrder": [],
       "AddedNamespaces": null
     }

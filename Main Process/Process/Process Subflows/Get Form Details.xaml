@@ -150,7 +150,7 @@
       <x:Boolean x:Key="ShouldCollapseAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="Get_Form_Details" sap:VirtualizedContainerService.HintSize="1451.6000000000001,4356.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Get_Form_Details" sap:VirtualizedContainerService.HintSize="1451.6000000000001,9603.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="strFormContent" />
       <Variable x:TypeArguments="x:String" Name="strMainPhoneNumber" />
@@ -344,7 +344,7 @@
         </Sequence>
       </If.Else>
     </If>
-    <Switch x:TypeArguments="x:String" DisplayName="Switch - business or hobbyist?" Expression="[out_dictFormDetails(&quot;BusinessOrHobbyist&quot;)]" sap:VirtualizedContainerService.HintSize="674,304.8" sap2010:WorkflowViewState.IdRef="Switch`1_2">
+    <Switch x:TypeArguments="x:String" DisplayName="Switch - business or hobbyist?" Expression="[out_dictFormDetails(&quot;BusinessOrHobbyist&quot;)]" sap:VirtualizedContainerService.HintSize="674,2236" sap2010:WorkflowViewState.IdRef="Switch`1_2">
       <Switch.Default>
         <Throw DisplayName="Throw BRE - customer type unknown" Exception="[new BusinessRuleException(&quot;Customer type unrecognised. Business or Hobbyist answer: &quot;+out_dictFormDetails(&quot;BusinessOrHobbyist&quot;))]" sap:VirtualizedContainerService.HintSize="334,91.2" sap2010:WorkflowViewState.IdRef="Throw_2">
           <sap:WorkflowViewStateService.ViewState>
@@ -360,15 +360,15 @@
           <x:Boolean x:Key="IsPinned">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Sequence x:Key="I'm registering on behalf of a business (Im registering on behalf of a business)" DisplayName="Extract business fields" sap:VirtualizedContainerService.HintSize="634,5504.4" sap2010:WorkflowViewState.IdRef="Sequence_7">
+      <Sequence x:Key="I'm registering on behalf of a business (Im registering on behalf of a business)" DisplayName="Extract business fields" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_7">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-            <x:Boolean x:Key="IsPinned">True</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <ui:LogMessage DisplayName="Log Message - business" sap:VirtualizedContainerService.HintSize="600,56.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Customer identified as Business&quot;]" />
-        <ui:MultipleAssign DisplayName="Extract form fields - business" sap:VirtualizedContainerService.HintSize="600,555.2" sap2010:WorkflowViewState.IdRef="MultipleAssign_7">
+        <ui:LogMessage DisplayName="Log Message - business" sap:VirtualizedContainerService.HintSize="1468.8,56.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Customer identified as Business&quot;]" />
+        <ui:MultipleAssign DisplayName="Extract form fields - business" sap:VirtualizedContainerService.HintSize="1468.8,555.2" sap2010:WorkflowViewState.IdRef="MultipleAssign_7">
           <ui:MultipleAssign.AssignOperations>
             <scg:List x:TypeArguments="ui:AssignOperation" Capacity="16">
               <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_41">
@@ -796,7 +796,7 @@
             </If.Else>
           </If>
         </Sequence>
-        <Sequence DisplayName="Format business purpose" sap:VirtualizedContainerService.HintSize="600,2067.2" sap2010:WorkflowViewState.IdRef="Sequence_47">
+        <Sequence DisplayName="Format business purpose" sap:VirtualizedContainerService.HintSize="600,1923.2" sap2010:WorkflowViewState.IdRef="Sequence_47">
           <Sequence.Variables>
             <Variable x:TypeArguments="x:Boolean" Name="boolBusinessPurposeMatch" />
             <Variable x:TypeArguments="sd:DataRow[]" Name="rowsBusinessPurpose" />
@@ -921,7 +921,7 @@
               </Sequence>
             </If.Else>
           </If>
-          <If Condition="[out_dictFormDetails(&quot;BusinessPurpose&quot;)=&quot;Other&quot;]" DisplayName="If business purpose is &quot;other&quot;" sap:VirtualizedContainerService.HintSize="502,842.4" sap2010:WorkflowViewState.IdRef="If_5">
+          <If Condition="[out_dictFormDetails(&quot;BusinessPurpose&quot;)=&quot;Other&quot;]" DisplayName="If business purpose is &quot;other&quot;" sap:VirtualizedContainerService.HintSize="502,698.4" sap2010:WorkflowViewState.IdRef="If_5">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -929,7 +929,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <If.Then>
-              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,596.4" sap2010:WorkflowViewState.IdRef="Sequence_15">
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,511.2" sap2010:WorkflowViewState.IdRef="Sequence_15">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:Boolean" Name="boolDis" />
                   <Variable x:TypeArguments="x:String" Name="strButtonSelected" />
@@ -953,7 +953,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </Assign>
-                <InvokeMethod DisplayName="Stop timer - business purpose other" sap:VirtualizedContainerService.HintSize="434,85.2" sap2010:WorkflowViewState.IdRef="InvokeMethod_3" MethodName="Stop">
+                <InvokeMethod DisplayName="Stop timer - business purpose other" sap:VirtualizedContainerService.HintSize="434,56.8" sap2010:WorkflowViewState.IdRef="InvokeMethod_3" MethodName="Stop">
                   <InvokeMethod.TargetObject>
                     <InArgument x:TypeArguments="sd1:Stopwatch">[g_swProcessingTimer]</InArgument>
                   </InvokeMethod.TargetObject>
@@ -978,12 +978,12 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ufa:FormActivity>
-                <InvokeMethod DisplayName="Start timer - business purpose other" sap:VirtualizedContainerService.HintSize="434,85.2" sap2010:WorkflowViewState.IdRef="InvokeMethod_4" MethodName="Start">
+                <InvokeMethod DisplayName="Start timer - business purpose other" sap:VirtualizedContainerService.HintSize="434,56.8" sap2010:WorkflowViewState.IdRef="InvokeMethod_4" MethodName="Start">
                   <InvokeMethod.TargetObject>
                     <InArgument x:TypeArguments="sd1:Stopwatch">[g_swProcessingTimer]</InArgument>
                   </InvokeMethod.TargetObject>
                 </InvokeMethod>
-                <If Condition="[boolDis or strButtonSelected=&quot;no&quot;]" DisplayName="Form dismissed? - business purpose other" sap:VirtualizedContainerService.HintSize="434,76.4" sap2010:WorkflowViewState.IdRef="If_24">
+                <If Condition="[boolDis or strButtonSelected=&quot;no&quot;]" DisplayName="Form dismissed? - business purpose other" sap:VirtualizedContainerService.HintSize="434,48" sap2010:WorkflowViewState.IdRef="If_24">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -1013,7 +1013,7 @@
               </Sequence>
             </If.Then>
             <If.Else>
-              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,83.6" sap2010:WorkflowViewState.IdRef="Sequence_16">
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_16">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1023,7 +1023,7 @@
             </If.Else>
           </If>
         </Sequence>
-        <Flowchart DisplayName="Second contact - business" sap:VirtualizedContainerService.HintSize="600,648" sap2010:WorkflowViewState.IdRef="Flowchart_3">
+        <Flowchart DisplayName="Second contact - business" sap:VirtualizedContainerService.HintSize="1468.8000000000002,658.84" sap2010:WorkflowViewState.IdRef="Flowchart_3">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1055,7 +1055,7 @@
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Sequence DisplayName="Extract second contact info" sap:VirtualizedContainerService.HintSize="581.6,1861.6" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                <Sequence DisplayName="Extract second contact info" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_32">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1134,7 +1134,7 @@
                             <OutArgument x:TypeArguments="x:String">[strSecondContactPhoneNumber]</OutArgument>
                           </ui:AssignOperation.To>
                           <ui:AssignOperation.Value>
-                            <InArgument x:TypeArguments="x:String">[If(not strSecondContactPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondContactPhoneNumber) or strSecondaryPhoneNumber.Trim="Not provided"),"0"+strSecondContactPhoneNumber,strSecondContactPhoneNumber)]</InArgument>
+                            <InArgument x:TypeArguments="x:String">[If(not strSecondContactPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondContactPhoneNumber) or strSecondaryPhoneNumber.Trim.ToLower="not provided"),"0"+strSecondContactPhoneNumber,strSecondContactPhoneNumber)]</InArgument>
                           </ui:AssignOperation.Value>
                         </ui:AssignOperation>
                       </scg:List>
@@ -1486,11 +1486,11 @@
           <x:Reference>__ReferenceID5</x:Reference>
         </Flowchart>
       </Sequence>
-      <Sequence x:Key="I'm a hobbyist keeper (Im a hobbyist keeper)" DisplayName="Extract hobbyist fields" sap:VirtualizedContainerService.HintSize="634,2126.8" sap2010:WorkflowViewState.IdRef="Sequence_8">
+      <Sequence x:Key="I'm a hobbyist keeper (Im a hobbyist keeper)" DisplayName="Extract hobbyist fields" sap:VirtualizedContainerService.HintSize="634,2023.2" sap2010:WorkflowViewState.IdRef="Sequence_8">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">True</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
         <ui:LogMessage DisplayName="Log Message - hobbyist" sap:VirtualizedContainerService.HintSize="600,56.8" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Customer identified as Hobbyist&quot;]" />
@@ -1586,14 +1586,14 @@
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
         </ui:MultipleAssign>
-        <If Condition="[not (g_Config(&quot;AcceptedTitles&quot;).ToString.Split(&quot;,&quot;).Contains(Regex.Replace(out_dictFormDetails(&quot;Title&quot;),&quot;[^A-z]&quot;,&quot;&quot;)) or String.IsNullOrEmpty(out_dictFormDetails(&quot;Title&quot;)))]" DisplayName="Valid title?" sap:VirtualizedContainerService.HintSize="600,324.4" sap2010:WorkflowViewState.IdRef="If_17">
+        <If Condition="[not (g_Config(&quot;AcceptedTitles&quot;).ToString.Split(&quot;,&quot;).Contains(Regex.Replace(out_dictFormDetails(&quot;Title&quot;),&quot;[^A-z]&quot;,&quot;&quot;)) or String.IsNullOrEmpty(out_dictFormDetails(&quot;Title&quot;)))]" DisplayName="Valid title?" sap:VirtualizedContainerService.HintSize="600,220.8" sap2010:WorkflowViewState.IdRef="If_17">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsPinned">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
           <If.Then>
-            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,69.6" sap2010:WorkflowViewState.IdRef="Sequence_43">
+            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_43">
               <Sequence.Variables>
                 <Variable x:TypeArguments="x:Boolean" Name="boolDis" />
                 <Variable x:TypeArguments="x:String" Name="strButtonSelected" />
@@ -1614,7 +1614,7 @@
             </Sequence>
           </If.Then>
           <If.Else>
-            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,83.6" sap2010:WorkflowViewState.IdRef="Sequence_44">
+            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_44">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1745,7 +1745,7 @@
                             <OutArgument x:TypeArguments="x:String">[strSecondContactPhoneNumber]</OutArgument>
                           </ui:AssignOperation.To>
                           <ui:AssignOperation.Value>
-                            <InArgument x:TypeArguments="x:String">[If(not strSecondContactPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondContactPhoneNumber) or strSecondContactPhoneNumber.Trim="Not provided"),"0"+strSecondContactPhoneNumber,strSecondContactPhoneNumber)]</InArgument>
+                            <InArgument x:TypeArguments="x:String">[If(not strSecondContactPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondContactPhoneNumber) or strSecondContactPhoneNumber.Trim.ToLower="not provided"),"0"+strSecondContactPhoneNumber,strSecondContactPhoneNumber)]</InArgument>
                           </ui:AssignOperation.Value>
                         </ui:AssignOperation>
                       </scg:List>
@@ -2144,7 +2144,7 @@
                 <OutArgument x:TypeArguments="x:String">[strMainPhoneNumber]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">[If(not strMainPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strMainPhoneNumber) or strMainPhoneNumber.Trim="Not provided"),"0"+strMainPhoneNumber,strMainPhoneNumber)]</InArgument>
+                <InArgument x:TypeArguments="x:String">[If(not strMainPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strMainPhoneNumber) or strMainPhoneNumber.Trim.ToLower="not provided"),"0"+strMainPhoneNumber,strMainPhoneNumber)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
             <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_154">
@@ -2152,7 +2152,7 @@
                 <OutArgument x:TypeArguments="x:String">[strSecondaryPhoneNumber]</OutArgument>
               </ui:AssignOperation.To>
               <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:String">[If(not strSecondaryPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondaryPhoneNumber) or strSecondaryPhoneNumber.Trim="Not provided"),"0"+strSecondaryPhoneNumber,strSecondaryPhoneNumber)]</InArgument>
+                <InArgument x:TypeArguments="x:String">[If(not strSecondaryPhoneNumber.StartsWith("0") and not (String.IsNullOrEmpty(strSecondaryPhoneNumber) or strSecondaryPhoneNumber.Trim.ToLower="not provided"),"0"+strSecondaryPhoneNumber,strSecondaryPhoneNumber)]</InArgument>
               </ui:AssignOperation.Value>
             </ui:AssignOperation>
           </scg:List>
@@ -2421,13 +2421,13 @@
         </Sequence>
       </If.Else>
     </If>
-    <ui:ForEach x:TypeArguments="scg:KeyValuePair(x:String, x:String)" CurrentIndex="{x:Null}" DisplayName="For Each form value" sap:VirtualizedContainerService.HintSize="674,535.6" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[out_dictFormDetails]">
+    <ui:ForEach x:TypeArguments="scg:KeyValuePair(x:String, x:String)" CurrentIndex="{x:Null}" DisplayName="For Each form value" sap:VirtualizedContainerService.HintSize="674,498.8" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[out_dictFormDetails]">
       <ui:ForEach.Body>
         <ActivityAction x:TypeArguments="scg:KeyValuePair(x:String, x:String)">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="scg:KeyValuePair(x:String, x:String)" Name="currentKeyValuePairOfTextAndText" />
           </ActivityAction.Argument>
-          <If Condition="[currentKeyValuePairOfTextAndText.Value.Trim=&quot;Not provided&quot;]" DisplayName="If value is &quot;not provided&quot;" sap:VirtualizedContainerService.HintSize="502,388.4" sap2010:WorkflowViewState.IdRef="If_34">
+          <If Condition="[currentKeyValuePairOfTextAndText.Value.Trim.ToLower=&quot;not provided&quot;]" DisplayName="If value is &quot;not provided&quot;" sap:VirtualizedContainerService.HintSize="502,329.6" sap2010:WorkflowViewState.IdRef="If_34">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -2457,7 +2457,7 @@
               </Sequence>
             </If.Then>
             <If.Else>
-              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,83.6" sap2010:WorkflowViewState.IdRef="Sequence_78">
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_78">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
